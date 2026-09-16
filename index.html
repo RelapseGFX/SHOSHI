@@ -17,9 +17,14 @@
     <link rel="stylesheet" href="/style.css">
     <link rel="icon" type="image/png" href="/assets/images/favicon.png">
     <meta name="google-site-verification" content="1_vwmmO-qKRul_nTV_dpFypHWvcxvzTuYNI2S7jiovY" />
+    <script>
+      if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('js-anime');
+      }
+    </script>
 </head>
 <body>
-    <header class="header scrolled">
+    <header class="header">
         <div class="wide__wrapper">
           <div class="nav-container">
             
@@ -38,6 +43,7 @@
                 <li class="nav-link-item"><a href="#services">Dienstleistungen</a></li>
                 <li class="nav-link-item"><a href="https://g.page/r/Ccn1-8NVFl2yEAI/review" target="_blank">Bewertungen</a></li>
                 <li class="nav-link-item"><a href="#work-stages">Arbeitsphasen</a></li>
+                <li class="nav-link-item"><a href="#projects">Projekte</a></li>
               </ul>
             </div>
             <div class="button-container">
@@ -346,54 +352,62 @@
               </div>
               <div id="Kitchen" aria-labelledby="tab-2" class="content__slideshow">
                 <div class="image__wrapper">
-                  <img src="/assets/images/apartment_thubnail.jpg" alt="">
+                  <img src="/assets/images/kitchen_thumbnail.jpg" alt="">
                 </div>
                 <ul class="cards-wrapper">
-                  <li class="single-card annotation-7">
+                  <li class="single-card kitchen-1">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will clean light switches and handles</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen Türgriffe und Klinken.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-8">
+                  <li class="single-card kitchen-2">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wipe down door frames</p></div>
+                            <div class="card-description"><p class="card-price">Wir wischen die Holzböden.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-9">
+                  <li class="single-card kitchen-3">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wipe down door frames</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen Arbeitsflächen und Spüle.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-10">
+                  <li class="single-card kitchen-4">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will clean and dust furniture</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen Herd und Backofen.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-11">
+                  <li class="single-card kitchen-5">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will vacuum carpets and rugs</p></div>
+                            <div class="card-description"><p class="card-price">Wir wischen die Fliesen ab.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-12">
+                  <li class="single-card kitchen-6">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wash the floors</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen Lampen und Deckenleuchten.</p></div>
+                        </div>
+                    </article>
+                  </li>
+                  <li class="single-card kitchen-7">
+                    <article class="snippet">
+                        <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
+                        <div class="card-content">
+                            <div class="card-description"><p class="card-price">Wir reinigen und entstauben die Schränke.</p></div>
                         </div>
                     </article>
                   </li>
@@ -401,54 +415,62 @@
               </div>
               <div id="Hallway" aria-labelledby="tab-3" class="content__slideshow">
                 <div class="image__wrapper">
-                  <img src="/assets/images/apartment_thubnail.jpg" alt="">
+                  <img src="/assets/images/hallway_thumbnail.jpg" alt="">
                 </div>
                 <ul class="cards-wrapper">
-                  <li class="single-card annotation-13">
+                  <li class="single-card hallway-1">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will clean light switches and handles</p></div>
+                            <div class="card-description"><p class="card-price">Wir polieren Spiegel und Glasflächen.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-14">
+                  <li class="single-card hallway-2">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wipe down door frames</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen Türgriffe und Klinken.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-15">
+                  <li class="single-card hallway-3">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wipe down door frames</p></div>
+                            <div class="card-description"><p class="card-price">Wir wischen Türrahmen und Türblätter ab.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-16">
+                  <li class="single-card hallway-4">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will clean and dust furniture</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen und pflegen den Holzboden.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-17">
+                  <li class="single-card hallway-5">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will vacuum carpets and rugs</p></div>
+                            <div class="card-description"><p class="card-price">Wir entstauben die Dekor-Wandpaneele.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-18">
+                  <li class="single-card hallway-6">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wash the floors</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen und entstauben die Sitzmöbel.</p></div>
+                        </div>
+                    </article>
+                  </li>
+                  <li class="single-card hallway-7">
+                    <article class="snippet">
+                        <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
+                        <div class="card-content">
+                            <div class="card-description"><p class="card-price">Wir reinigen Lichtschalter und Leuchten.</p></div>
                         </div>
                     </article>
                   </li>
@@ -456,54 +478,62 @@
               </div>
               <div id="Bathroom" aria-labelledby="tab-4" class="content__slideshow">
                 <div class="image__wrapper">
-                  <img src="/assets/images/apartment_thubnail.jpg" alt="">
+                  <img src="/assets/images/bathroom_thumbnail.jpg" alt="">
                 </div>
                 <ul class="cards-wrapper">
-                  <li class="single-card annotation-19">
+                  <li class="single-card bathroom-1">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will clean light switches and handles</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen die Badewanne gründlich.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-20">
+                  <li class="single-card bathroom-2">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wipe down door frames</p></div>
+                            <div class="card-description"><p class="card-price">Wir desinfizieren Toilette und Bidet.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-21">
+                  <li class="single-card bathroom-3">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wipe down door frames</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen Waschbecken und Armaturen.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-22">
+                  <li class="single-card bathroom-4">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will clean and dust furniture</p></div>
+                            <div class="card-description"><p class="card-price">Wir polieren Spiegel und Glasflächen.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-23">
+                  <li class="single-card bathroom-5">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will vacuum carpets and rugs</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen die Badematten.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-24">
+                  <li class="single-card bathroom-6">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wash the floors</p></div>
+                            <div class="card-description"><p class="card-price">Wir wischen die Fliesenböden.</p></div>
+                        </div>
+                    </article>
+                  </li>
+                  <li class="single-card bathroom-7">
+                    <article class="snippet">
+                        <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
+                        <div class="card-content">
+                            <div class="card-description"><p class="card-price">Wir putzen die Fenster streifenfrei.</p></div>
                         </div>
                     </article>
                   </li>
@@ -511,54 +541,62 @@
               </div>
               <div id="Balcony" aria-labelledby="tab-5" class="content__slideshow">
                 <div class="image__wrapper">
-                  <img src="/assets/images/apartment_thubnail.jpg" alt="">
+                  <img src="/assets/images/balcony_thumbnail.jpg" alt="">
                 </div>
                 <ul class="cards-wrapper">
-                  <li class="single-card annotation-25">
+                  <li class="single-card balcony-1">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will clean light switches and handles</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen und pflegen die Gartenmöbel.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-26">
+                  <li class="single-card balcony-2">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wipe down door frames</p></div>
+                            <div class="card-description"><p class="card-price">Wir wischen den Tisch und die Ablagen ab.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-27">
+                  <li class="single-card balcony-3">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wipe down door frames</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen den Bodenbelag.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-28">
+                  <li class="single-card balcony-4 dot-right">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will clean and dust furniture</p></div>
+                            <div class="card-description"><p class="card-price">Wir putzen Fenster und Glastüren.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-29">
+                  <li class="single-card balcony-5">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will vacuum carpets and rugs</p></div>
+                            <div class="card-description"><p class="card-price">Wir säubern Blumentöpfe und Pflanzkübel.</p></div>
                         </div>
                     </article>
                   </li>
-                  <li class="single-card annotation-30">
+                  <li class="single-card balcony-6">
                     <article class="snippet">
                         <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
                         <div class="card-content">
-                            <div class="card-description"><p class="card-price">We will wash the floors</p></div>
+                            <div class="card-description"><p class="card-price">Wir reinigen die Holzlamellen.</p></div>
+                        </div>
+                    </article>
+                  </li>
+                  <li class="single-card balcony-7">
+                    <article class="snippet">
+                        <div class="card-thubnail"><img src="/assets/radio.svg" alt="{{ post.data.imageAlt }}"></a></div>
+                        <div class="card-content">
+                            <div class="card-description"><p class="card-price">Wir polieren das Balkongeländer.</p></div>
                         </div>
                     </article>
                   </li>
@@ -580,60 +618,209 @@
         </div>
         <div class="form__wrapper">
           <form
-            name="contact" method="POST" data-netlify="true" onSubmit="submit" class="contact__form"
+            name="contact" method="POST" data-netlify="true" class="calculator__form"
             data-netlify-honeypot="bot-field"
           >
+            <input type="hidden" name="form-name" value="contact">
             <input class="d-none dissapear" name="bot-field">
-            <div class="contact__parts">
-              <input 
-                type="text"
-                placeholder="Full name"
-                name="name" inputmode="text"
-                title="Please enter your name"
-                onkeydown="return /[a-zA-Z ]/i.test(event.key)"
-                placeholder="Emri juaj"
-                required 
-              >
-              <input
-               type="text"
-                placeholder="Phone number"
-                name="number"
-                onkeydown="
-                  return (
-                    /[0-9]/.test(event.key) ||          // allow digits
-                    ['Backspace','Delete','Tab','Enter','ArrowLeft','ArrowRight','Home','End'].includes(event.key)
-                  );
-                " 
-                placeholder="Emri juaj"
-                required 
-              >
-              <select id="fruit" name="fruit">
-                <option value=""><img src="/assets/arrow__down.svg" alt="">Art der Reinigung</option>
-                <option value="apple">Grundreinigung</option>
-                <option value="banana">Standardreinigung</option>
-                <option value="orange">Tiefenreinigung</option>
-              </select>
-              <input type="text" placeholder="Email" name="Email" inputmode="email" autocomplete="email" required>
-              <input type="text" placeholder="Area, m²" name="area">
+            <input type="hidden" name="immobilie" id="calcProperty" value="Wohnung">
+            <input type="hidden" name="reinigungsart" id="calcCleaning" value="Grundreinigung">
+            <input type="hidden" name="flaeche" id="calcArea" value="50">
+            <input type="hidden" name="zusatzleistungen" id="calcExtras" value="">
+
+            <div class="calculator__top">
+                <div class="calculator__step">
+                    <h3 class="step__title">Art der Immobilie</h3>
+                    <div class="property__options">
+                        <button type="button" class="property__option active" data-property="Wohnung">
+                            <span class="property__avatar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="5" y="3" width="14" height="18"></rect>
+                                    <line x1="9" y1="7" x2="9" y2="7.01"></line>
+                                    <line x1="15" y1="7" x2="15" y2="7.01"></line>
+                                    <line x1="9" y1="12" x2="9" y2="12.01"></line>
+                                    <line x1="15" y1="12" x2="15" y2="12.01"></line>
+                                    <rect x="9.5" y="16" width="5" height="5"></rect>
+                                </svg>
+                                <i class="property__check">✓</i>
+                            </span>
+                            <span class="property__label">Wohnung</span>
+                        </button>
+                        <button type="button" class="property__option" data-property="Haus">
+                            <span class="property__avatar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 11.5 12 4l8 7.5"></path>
+                                    <path d="M6 10v10h12V10"></path>
+                                    <rect x="10" y="14" width="4" height="6"></rect>
+                                </svg>
+                                <i class="property__check">✓</i>
+                            </span>
+                            <span class="property__label">Haus</span>
+                        </button>
+                        <button type="button" class="property__option" data-property="Büro">
+                            <span class="property__avatar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="8" width="18" height="12" rx="2"></rect>
+                                    <path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"></path>
+                                    <line x1="3" y1="13" x2="21" y2="13"></line>
+                                </svg>
+                                <i class="property__check">✓</i>
+                            </span>
+                            <span class="property__label">Büro</span>
+                        </button>
+                        <button type="button" class="property__option" data-property="Außenbereich">
+                            <span class="property__avatar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="9" r="5"></circle>
+                                    <line x1="12" y1="14" x2="12" y2="20"></line>
+                                    <line x1="9" y1="20" x2="15" y2="20"></line>
+                                </svg>
+                                <i class="property__check">✓</i>
+                            </span>
+                            <span class="property__label">Außenbereich</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="calculator__step">
+                    <h3 class="step__title">Art der Reinigung</h3>
+                    <div class="cleaning__options">
+                        <label class="radio__option">
+                            <input type="radio" name="cleaningType" value="Grundreinigung" checked>
+                            <span class="radio__control"></span>
+                            Grundreinigung
+                        </label>
+                        <label class="radio__option">
+                            <input type="radio" name="cleaningType" value="Standardreinigung">
+                            <span class="radio__control"></span>
+                            Standardreinigung
+                        </label>
+                        <label class="radio__option">
+                            <input type="radio" name="cleaningType" value="Tiefenreinigung">
+                            <span class="radio__control"></span>
+                            Tiefenreinigung
+                        </label>
+                    </div>
+                </div>
             </div>
-            
-             <button class="btn btn--primary" type="submit">
-              <i><img src="/assets/button_arrow.svg" alt=""></i>
-              <span>kontakt
-                aufnehmen</span>
-            </button>
-            
+
+            <div class="calculator__step calculator__step--area">
+                <h3 class="step__title">Fläche, m²</h3>
+                <div class="area__slider">
+                    <output class="area__value" id="areaValue">50</output>
+                    <input type="range" class="area__range" id="areaRange" min="10" max="300" step="5" value="50">
+                </div>
+            </div>
+
+            <div class="calculator__step calculator__step--extras">
+                <h3 class="step__title">Zusatzleistungen</h3>
+                <div class="extras__grid">
+                    <label class="extra__option"><input type="checkbox" value="Kühlschrank reinigen"><span class="extra__box"></span>Kühlschrank reinigen</label>
+                    <label class="extra__option"><input type="checkbox" value="Wäsche bügeln"><span class="extra__box"></span>Wäsche bügeln</label>
+                    <label class="extra__option"><input type="checkbox" value="Küchenschränke innen reinigen"><span class="extra__box"></span>Küchenschränke innen reinigen</label>
+                    <label class="extra__option"><input type="checkbox" value="Mikrowelle reinigen"><span class="extra__box"></span>Mikrowelle reinigen</label>
+                    <label class="extra__option"><input type="checkbox" value="Kronleuchter abwischen"><span class="extra__box"></span>Kronleuchter abwischen</label>
+                    <label class="extra__option"><input type="checkbox" value="Backofen innen reinigen"><span class="extra__box"></span>Backofen innen reinigen</label>
+                    <label class="extra__option"><input type="checkbox" value="Balkon aufräumen"><span class="extra__box"></span>Balkon aufräumen</label>
+                    <label class="extra__option"><input type="checkbox" value="Sofa Textilreinigung"><span class="extra__box"></span>Sofa Textilreinigung</label>
+                    <label class="extra__option"><input type="checkbox" value="Vorhänge bügeln & aufhängen"><span class="extra__box"></span>Vorhänge bügeln &amp; aufhängen</label>
+                    <label class="extra__option"><input type="checkbox" value="Teppich reinigen"><span class="extra__box"></span>Teppich reinigen</label>
+                    <label class="extra__option"><input type="checkbox" value="Sessel Textilreinigung"><span class="extra__box"></span>Sessel Textilreinigung</label>
+                    <label class="extra__option"><input type="checkbox" value="Einflügelfenster putzen"><span class="extra__box"></span>Einflügelfenster putzen</label>
+                </div>
+            </div>
+
+            <div class="calculator__step calculator__step--contact">
+                <div class="calculator__contact">
+                    <div class="calculator__fields">
+                        <div class="field__row">
+                          <input
+                            type="text"
+                            name="name" inputmode="text"
+                            title="Please enter your name"
+                            onkeydown="return /[a-zA-Z ]/i.test(event.key)"
+                            placeholder="Name"
+                            required
+                          >
+                          <input
+                            type="text"
+                            name="phone"
+                            inputmode="numeric"
+                            maxlength="15"
+                            onkeydown="
+                              return (
+                                /[0-9]/.test(event.key) ||
+                                ['Backspace','Delete','Tab','Enter','ArrowLeft','ArrowRight','Home','End'].includes(event.key)
+                              );
+                            "
+                            oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+                            placeholder="Telefonnummer"
+                            required
+                          >
+                        </div>
+                        <div class="field__row field__row--single">
+                          <input type="email" name="email" placeholder="E-Mail-Adresse" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <button class="btn btn--primary calculator__submit" type="submit">
+                      <i><img src="/assets/button_arrow.svg" alt=""></i>
+                      <span>kontakt
+                        aufnehmen</span>
+                    </button>
+                </div>
+            </div>
           </form>
-         
-          
         </div>
         
       </div>
       
     </section>
+    <section id="projects" class="projects__section">
+        <div class="container">
+            <div class="carousel__heading">
+                <h2 class="section__title">Unsere Blitzblank-Projekte</h2>
+            </div>
+            <div class="projects__carousel">
+                <div class="projects__track">
+                    <div class="projects__page projects__grid">
+                        <div class="project__card">
+                            <img src="assets/images/projekte/ae1e60ea-f565-4bd0-8a7e-823c076f2eac.jfif" alt="Projekt 1" loading="lazy">
+                        </div>
+                        <div class="project__card">
+                            <img src="assets/images/projekte/29bea2c5-ed16-4890-9312-1fa8da37b4a6.jfif" alt="Projekt 2" loading="lazy">
+                        </div>
+                        <div class="project__card">
+                            <img src="assets/images/projekte/466b041d-f680-4071-9d7b-a4c078a2e99d.jfif" alt="Projekt 3" loading="lazy">
+                        </div>
+                        <div class="project__card">
+                            <img src="assets/images/projekte/4c0b1f26-d88a-4433-9f07-a3800906d8fa.jfif" alt="Projekt 4" loading="lazy">
+                        </div>
+                        <div class="project__card">
+                            <img src="assets/images/projekte/e61ba928-4baf-4f83-8a1c-d0e68c5e2e21.jfif" alt="Projekt 5" loading="lazy">
+                        </div>
+                        <div class="project__card">
+                            <img src="assets/images/projekte/95f9f414-552e-40c8-ab67-1b8a244a3f1d.jfif" alt="Projekt 6" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="projects__page projects__grid">
+                        <div class="project__card">
+                            <img src="assets/images/projekte/a4a0d180-031a-47b2-b08d-7b65867145ab.jfif" alt="Projekt 7" loading="lazy">
+                        </div>
+                        <div class="project__card">
+                            <img src="assets/images/projekte/178b8144-3500-4048-adbf-71a593bee122.jfif" alt="Projekt 8" loading="lazy">
+                        </div>
+                        <div class="project__card">
+                            <img src="assets/images/projekte/59f9f2ad-e829-430b-ba62-aa025b72522d.jfif" alt="Projekt 9" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <div class="projects__dots"></div>
+            </div>
+        </div>
+    </section>
     <section class="contact__thumbnail">
       <div class="contact__background"></div>
-    </section>  
+    </section>
     <section  class="contact__us">
       <div class="container">
         <div class="contact__wrapper">
@@ -641,7 +828,7 @@
             <div class="upper__part">
               <h2 class="section__title">Kontakte</h2>
               <p class="contact__line"><span class="contact__label">Adresse:</span><span>Heinsheimerstr. 14 74906 Bad Rappenau</span></p>
-              <p class="contact__line"><span class="contact__label">Telefon:</span><span>+49 01520 6406144</span></p>
+              <p class="contact__line"><span class="contact__label">Telefon:</span><span>+49 01520 6406144<br>+49 176 41680979</span></p>
               <p class="contact__line"><span class="contact__label">E-Mail:</span><span>shoshi.reinigung@gmail.com</span></p>
               <div class="social__icons">
                 <i><a href="https://wa.me/+49015206406144" target="_blank"><img src="/assets/whatsapp_icon.svg" alt=""></a></i>
@@ -695,6 +882,10 @@
     <script src="carousel.js"></script>
     <script src="animation.js"></script>
     <script src="script.js"></script>
-    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" integrity="sha512-aNMyYYxdIxIaot0Y1/PLuEu3eipGCmsEUBrUq+7aVyPGMFH8z0eTP0tkqAvv34fzN6z+201d3T8HPb1svWSKHQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="scroll-animations.js"></script>
+    <script src="projects-carousel.js"></script>
+    <script src="calculator.js"></script>
+
 </body>
 </html>

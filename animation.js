@@ -42,6 +42,7 @@
   if (!container) return;
 
   const list = container.querySelector(".tabs-list");
+  if (!list) return;
   const buttons = list.querySelectorAll(".tabs-button");
   const panels = container.querySelectorAll(".tabs__panels > div");
 
@@ -95,9 +96,9 @@
 (() => {
   const header = document.querySelector("header");
   if (header) {
-    document.addEventListener("scroll", () =>
-      header.classList.toggle("scrolled", window.scrollY > 0)
-    );
+    const updateScrolled = () => header.classList.toggle("scrolled", window.scrollY > 0);
+    document.addEventListener("scroll", updateScrolled);
+    updateScrolled();
   }
 
   window.toggleTrailer = () => {
